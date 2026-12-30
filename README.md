@@ -70,6 +70,6 @@
 
 ### 1. 環境安裝
 ```bash
-git clone [https://github.com/](https://github.com/)<你的帳號>/mvtec-industrial-anomaly-detection.git
+git clone [https://github.com/](https://github.com/)<unachen6632>/mvtec-industrial-anomaly-detection.git
 cd mvtec-industrial-anomaly-detection
 pip install -r requirements.txt
